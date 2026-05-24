@@ -1,5 +1,5 @@
 {
-  "name": "ghswitch",
+  "name": "@vaibhavpachpute/ghswitch",
   "version": "1.0.0",
   "description": "Switch between multiple GitHub accounts seamlessly — browser OAuth, SSH key auto-upload, Windows Credential Manager support",
   "main": "src/index.js",
