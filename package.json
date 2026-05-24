@@ -1,0 +1,38 @@
+{
+  "name": "ghswitch",
+  "version": "1.0.0",
+  "description": "Switch between multiple GitHub accounts seamlessly — browser OAuth, SSH key auto-upload, Windows Credential Manager support",
+  "main": "src/index.js",
+  "bin": {
+    "ghswitch": "./bin/ghswitch.js"
+  },
+  "scripts": {
+    "start": "node bin/ghswitch.js"
+  },
+  "dependencies": {
+    "commander": "^11.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "github",
+    "account",
+    "manager",
+    "git",
+    "ssh",
+    "switch",
+    "cli",
+    "credentials",
+    "multiple accounts"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VaibhavPachpute21/ghswitch.git"
+  },
+  "homepage": "https://github.com/VaibhavPachpute21/ghswitch#readme",
+  "bugs": {
+    "url": "https://github.com/VaibhavPachpute21/ghswitch/issues"
+  }
+}
