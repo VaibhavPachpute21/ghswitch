@@ -34,8 +34,8 @@ npm install -g ghswitch
 ### Option B — from source
 
 ```bash
-git clone https://github.com/yourusername/gham
-cd gham
+git clone https://github.com/VaibhavPachpute21/ghswitch.git
+cd ghswitch
 npm install
 npm install -g .
 ```
@@ -214,20 +214,6 @@ It is stored locally — gham never sends it anywhere except the GitHub API.
 
 ```bash
 ghswitch doctor     # always the first thing to run when something's wrong
-```
-
----
-
-## Publishing to npm
-
-```bash
-# Update version in package.json
-npm publish
-```
-
-Users install with:
-```bash
-npm install -g ghswitch
 ```
 
 ---
